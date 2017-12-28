@@ -9,7 +9,12 @@
 ## Список методов
 * [**GET /anime/**](GET-anime) - получение первых 20 записей, отсортированных по дате последнего изменения.
 * [**PATCH /anime/{{id}}/**](PATCH-anime) - редактирование страницы аниме по id.
+* [**GET /profile/**](GET-profile)
+* [**GET /settings/**](GET-settings)
+* [**PATCH /settings/**](PATCH-settings)
+* [**GET /library/**](GET-library)
+* [**GET /library/collections/**](GET--library-collections)
 ### Необходимы привилегии администратора
-* [**POST /anime/**](POST-anime) - Создание страницы.
+* [**POST /anime/**](POST-anime) - Создание страницы аниме.
 
 ## FAQ
