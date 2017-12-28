@@ -15,9 +15,12 @@
 * [**GET /library/**](GET-library)
 * [**GET /library/collections/**](GET-library-collections)
 * [**POST /library/collections/**](POST-library-collections)
+* [**DELETE /library/collections/**](DELETE-library-collections)
 * [**GET /library/collection/{{name|id}}/**](GET-library-collection)
 * [**PATCH /library/collection/{{name|id}}/**](PATCH-library-collection)
+* [**DELETE /library/collection/{{id}}/**](DELETE-library-collection)
 ### Необходимы привилегии администратора
 * [**POST /anime/**](POST-anime) - Создание страницы аниме.
+* [**DELETE /anime/{{id}}**](DELETE-anime)
 
 ## FAQ
