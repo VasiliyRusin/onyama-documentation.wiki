@@ -1,1 +1,1 @@
-У вас есть вопросы или предложения? Откройте новый [тикет](https://github.com/VasiliyRusin/onyama-documentation/issues/new). Или напишите нам на почту support@onyama.online
+У вас есть вопросы или предложения? Откройте новый [тикет](../issues/new). Или напишите нам на почту support@onyama.online
